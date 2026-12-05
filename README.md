@@ -2,7 +2,7 @@
 
 ### AI-Powered Food Rescue and Redistribution Platform
 
-FoodNest is a web-based platform designed to connect food donors such as restaurants, grocery stores, bakeries and individuals with nearby NGOs and recipient communities.
+FoodNest is a web-based platform designed to connect food donors such as restaurants, weddings, occasions, grocery stores, bakeries and individuals with nearby NGOs and recipient communities.
 
 Our mission is to reduce food wastage, fight hunger and make surplus food accessible to people who need it.
 
